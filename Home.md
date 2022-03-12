@@ -1,9 +1,9 @@
 # Welcome to the test wiki!
 
 ```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
+flowchart TD
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
 ```
