@@ -1,9 +1,8 @@
 # Welcome to the test wiki!
-
-```mermaid
+'''mermaid
 flowchart TD
     A-->B;
     A-->C;
     B-->D;
     C-->D;
-```
+'''
